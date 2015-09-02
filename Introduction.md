@@ -7,6 +7,7 @@ The library is essentially divided into two parts: one part for the construction
 The class hierarchy is very simple and easily extensible through the _strategy design pattern_.
 This library uses some classes package Align2 for pairwise alignments.
 
+Each class is "_talking code_" and documented in Doxygen documentation.
 The main classes are the following:
 
 ### DistanceMatrix
