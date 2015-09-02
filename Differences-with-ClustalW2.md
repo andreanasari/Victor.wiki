@@ -4,6 +4,6 @@ The current implementation provides different results from the original ClutalW 
 
 * Many important variables are **scaled** in the original code (like gap, weights, etc.), also the normalization of the weights of the guides tree is different from that one described in the reference paper.
 
-* **Weight matrices** In the original papers the distances are measured directly from the guide tree to select the right substitution matrix, in the current implementation the matrix is selected by the average percent indentity of the sequences. This feature is imported.
+* **Weight matrices**: In the original papers the distances are measured directly from the guide tree to select the right substitution matrix, in the current implementation the matrix is selected by the average percent indentity of the sequences. This feature is imported.
 
-* **Initial gap penalties** depending on the substitution matrix choosed a scaling factor is applied (e.g. 0.5 for Blosum30). This feature is imported.
+* **Initial gap penalties**: depending on the substitution matrix choosed a scaling factor is applied (e.g. 0.5 for Blosum30). This feature is imported.
