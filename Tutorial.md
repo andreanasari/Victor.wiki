@@ -90,3 +90,10 @@ to show options and default parameters:
        [--outMsa <name>] 	 Name of the MSA output FASTA file (default = to screen)
        [--clustal]		     MSA output in clustal format (default = FASTA)
 
+The following example show how to build the MSA of hemoglobin subunit beta from different species:
+
+    Msa --in hem_b.fasta --outMsa msa.fasta --outNewick guideTree.newick
+
+This is the result of the multiple alignment displayed with Jalview:
+
+![msa](https://raw.githubusercontent.com/wiki/andreanasari/Victor/msa.png)
