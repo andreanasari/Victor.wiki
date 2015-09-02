@@ -33,8 +33,6 @@ to show options and default parameters:
        [--out <name>]    	 Name of the Newick tree format output file (default = to screen)
        [--rooted] 	   	 	 Reroot the tree with 'mid-point' method (NJ only)
 
-### UPGMA
-
 The following example show how to build the UPGMA tree of hemoglobin subunit beta from different species:
 
     PhylogeneticTrees  --in hem_b.fasta --out upgma.newick --upgma
@@ -55,3 +53,40 @@ Unrooted NJ tree:
 
 Rooted NJ tree:
 ![rooted nj](https://raw.githubusercontent.com/wiki/andreanasari/Victor/rooted_nj.png)
+
+## Msa
+
+This program is an implementation of ClustalW (Thompson, Higgins & Gibson, 1994), one variant of the progressive method for multiple sequence alignment.
+Use 
+
+    Msa -h
+
+to show options and default parameters:
+
+    Options:
+     * [--in <name>]     	 Name of input FASTA file
+       [--verbose]       	 Verbose mode
+    
+    Distance matrix:
+       [--global]        	 Needleman-Wunsch-Gotoh global alignment (default)
+       [--local]         	 Smith-Waterman local alignment
+       [--freeshift]     	 Free-shift alignment
+       [--matrix <name>] 	 Custom distance matrix
+       [-m <name>]       	 Name of substitution matrix file (default = blosum30.dat)
+       [-o <double>]     	 Open gap penalty (default = 10.00)
+       [-e <double>]     	 Extension gap penalty (default = 0.10)
+    
+    Clustering method:
+       [--upgma]         	 Unweighted Pair Group Method with Arithmetic Mean (default = Neighbor joining)
+    
+    ClustalW options:
+       [--cwo <double>]  	 Open gap penalty (default = 10.00)
+       [--cwe <double>]  	 Extension gap penalty (default = 0.20)
+       [--cutoff <double>] 	 Cutoff value for divergent sequences (default = 0.4)
+       [--pam ] 		     PAM substitution matrix series (default = Blosum)
+    
+    Output format:
+       [--outNewick <name>]	 Name of the Newick tree format output file (default = to screen)
+       [--outMsa <name>] 	 Name of the MSA output FASTA file (default = to screen)
+       [--clustal]		     MSA output in clustal format (default = FASTA)
+
