@@ -21,12 +21,12 @@ Is the abstract class for hierarchical clustering, implemented by classes that N
 Is the data structure rappreseting a node of the clustering tree, SingleCluster represents a tree's leaf containing a Sequence object.
 
 ### PhylogeneticTreeExporter 
-Is the Abstract class for clustering tree exporter, implemented by NewickPhylogeneticTreeExporter.
+It's the Abstract class for clustering tree exporter, implemented by NewickPhylogeneticTreeExporter.
 
 ### ClustalW
 
-ClustalW is the class that implements the heuristic for multiple alignment. To achieve the multiple alignments it implements a version of Gotoh (MsaNWG) for progressive alignments that supports position-specific gap penalties (MsaGapFunction), the class architecture is similar to that for the pairwise alignment on the Align2 package.
-The result of the multiple alignment is contained in an instance of MultipleAlignment.
+ClustalW is the class that implements the heuristic for multiple alignment. To achieve multiple alignments it implements a version of Gotoh (MsaNWG) for progressive alignments that supports position-specific gap penalties (MsaGapFunction), the class architecture is similar to that for pairwise alignment on the Align2 package.
+The result of multiple alignment is contained in an instance of MultipleAlignment.
 
 ### PhylogeneticTrees, MSA 
-These are the two programs that use the library Phylogenesis, for more details on usage see [Tutorial section](https://github.com/andreanasari/Victor/wiki/Tutorial).
+These are two programs that use the library Phylogenesis, for more details on usage see [Tutorial section](https://github.com/andreanasari/Victor/wiki/Tutorial).
