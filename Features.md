@@ -49,8 +49,52 @@ The output will be something like:
     Exporting phylogenetic tree in the Newick format...
     Writing newick file tree.newick
 
+## MSA
 
+This program is an implementation of ClustalW (Thompson, Higgins & Gibson, 1994), one variant of the progressive method for multiple sequence alignment.
+Guide tree is builded with NJ (or UPGMA) and provided as output in the Newick tree format.
+Input must be provided as FASTA format, it is possible to provide also the scoring matrix as input 
+or it can be dynamically calculated using global, local or freeshift alignments. 
 
+The program builds first the phylogenetic tree rooted as described in the previous section, through:
+- UPGMA
+- NJ
 
+On the basis of the tree obtained (guides tree) are executed a series of progressive alignments between the various nodes of the tree, starting from the leaves up to the root.
+The progressive alignments can be obtained with:
+- PAM matrices
+- BLOSUM Matrices 
 
+You need not to specify exactly which one (e.g. Blosum 62 or 30) the program will be select the most suitable matrix during execution.
 
+The **most divergent sequences** (most different on average from all of the other sequences) are usually the most difficult to align correctly. It is sometimes better to delay the incorporation of these sequences until all of the more easily aligned sequences are merged first. This can be done setting the cutoff value (default 0.4).
+
+The result of the multiple alignment can be in:
+- Fasta format
+- Clustal format
+
+To obtain a multiple alignment:
+
+    Msa --in hem_b.fasta --upgma --outMsa result.fasta --outNewick guideTree.newick
+
+The output will be something like:
+
+    VICTOR - Multiple sequence alignment generator
+
+    Start of Pairwise alignments
+    Aligning...
+
+    Sequences ( 1: 2) Aligned. Identity Score:  87.81 Score: 80.12
+    Sequences ( 1: 3) Aligned. Identity Score:  52.74 Score: 43.27
+    ...
+
+    Performing UPGMA clustering
+    Start of Multiple Alignment
+
+    Aligning...
+    Sequences:   2  Score: 545.44
+    Sequences:   2  Score: 55.95
+    ...
+
+    Writing newick file guideTree.newick
+    Writing multiple alignment file result.fasta
