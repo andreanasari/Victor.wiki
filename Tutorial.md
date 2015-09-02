@@ -1,1 +1,57 @@
-todo
+In the sample folder are available all input and output files used in this tutorial. 
+Remember to set environment variables before running any application:
+
+    export VICTOR_ROOT=/<your_folder>/victor/  
+    export PATH=$PATH:/<your_folder>/victor/bin/ 
+
+## PhylogeneticTrees
+
+This program calculates phylogenetic trees for the sequences provided as FASTA input. 
+Use 
+
+    PhylogeneticTrees -h
+
+to show options and default parameters:
+    
+    Options:
+     * [--in <name>]     	 Name of input FASTA file
+       [--verbose]       	 Verbose mode
+    
+    Distance matrix:
+       [--global]        	 Needleman-Wunsch-Gotoh global alignment (default)
+       [--local]         	 Smith-Waterman local alignment
+       [--freeshift]     	 Free-shift alignment
+       [--matrix <name>] 	 Custom distance matrix
+       [-m <name>]       	 Name of substitution matrix file (default = blosum30.dat)
+       [-o <double>]     	 Open gap penalty (default = 10.00)
+       [-e <double>]     	 Extension gap penalty (default = 0.10)
+    
+    Clustering method:
+       [--upgma]         	 Unweighted Pair Group Method with Arithmetic Mean (default = Neighbor joining)
+    
+    Output format:
+       [--out <name>]    	 Name of the Newick tree format output file (default = to screen)
+       [--rooted] 	   	 	 Reroot the tree with 'mid-point' method (NJ only)
+
+### UPGMA
+
+The following example show how to build the UPGMA tree of hemoglobin subunit beta from different species:
+
+    PhylogeneticTrees  --in hem_b.fasta --out upgma.newick --upgma
+
+Default is NJ:
+
+    PhylogeneticTrees  --in hem_b.fasta --out nj.newick
+
+You can use option "--rooted" to get the version of the rooted tree by mid-point method:
+
+    PhylogeneticTrees  --in hem_b.fasta --out nj.newick --rooted
+
+It will produce the files nj.newick (unrooted tree) and rooted_nj.newick (roooted tree).
+These are the phylogenetic trees obtained and displayed with the Newick Tool from [http://trex.uqam.ca/index.php?action=newick&project=trex](http://trex.uqam.ca/index.php?action=newick&project=trex):
+
+Unrooted NJ tree:
+![nj tree](https://raw.githubusercontent.com/wiki/andreanasari/Victor/nj.png)
+
+Rooted NJ tree:
+![rooted nj](https://raw.githubusercontent.com/wiki/andreanasari/Victor/rooted_nj.png)
