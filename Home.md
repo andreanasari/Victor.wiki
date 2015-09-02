@@ -1,6 +1,6 @@
 This repository contains the realization of the project "**Phylogeny**" for the course of bioinformatics 2.
 
-The [Introduction ](https://github.com/andreanasari/Victor/wiki/Introduction) section briefly describes the module phylogeny with its main classes, section [Features ](https://github.com/andreanasari/Victor/wiki/Features) are described in detail all implemented  aspects. See [Tutorial](https://github.com/andreanasari/Victor/wiki/Tutorial) section for how to use them.
+The [Introduction ](https://github.com/andreanasari/Victor/wiki/Introduction) section briefly describes the module phylogeny with its main classes, in the section [Features ](https://github.com/andreanasari/Victor/wiki/Features) are described in detail all implemented  aspects. See [Tutorial](https://github.com/andreanasari/Victor/wiki/Tutorial) section for how to use them.
 To carry out the project it was necessary to correct some bugs in the Align2 package and extend it, all can be found in the section [Victor changes]( https://github.com/andreanasari/Victor/wiki/Victor-changes).
 
 **Note:** ClustalW2 is a great heuristic and many of the current features are not documented in the original doc   _CLUSTAL W: improving the sensitivity of progressive multiple sequence alignment through sequence weighting, position-specific gap penalties and weight matrix choice._
