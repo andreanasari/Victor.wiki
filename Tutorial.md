@@ -94,6 +94,6 @@ The following example show how to build the MSA of hemoglobin subunit beta from 
 
     Msa --in hem_b.fasta --outMsa msa.fasta --outNewick guideTree.newick
 
-This is the result of the multiple alignment displayed with Jalview:
+This is the result of multiple alignment displayed with Jalview:
 
 ![msa](https://raw.githubusercontent.com/wiki/andreanasari/Victor/msa.png)
